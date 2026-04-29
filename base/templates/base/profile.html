@@ -23,8 +23,8 @@
             <p>@{{user.username}}</p>
             {% if request.user.username == user.username %}
             <a href="{% url 'edit-profile' %}" class="btn btn--main btn--pill">Edit Profile</a>
+            {% endif %}
           </div>
-          {% endif %}
       
           <div class="profile__about">
             <h3>About</h3>
@@ -38,12 +38,14 @@
 
         <div class="roomList__header">
           <div>
-            <h2>Study Servers Hosted by {{user.username}} </a>
-            </h2>
+            <h2>Study Servers Hosted by {{user.username}}</h2>
           </div>
         </div>
-       {% include 'base/feed_componet.html' %}
-      </div>
+
+        {% include 'base/feed_componet.html' %}
+      
+        </div>
+
       <!-- Room List End -->
 
       <!-- Activities Start -->
